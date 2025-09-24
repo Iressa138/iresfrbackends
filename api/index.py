@@ -175,7 +175,7 @@ def cacheplatfabid():
 
 @app.route('/api/TitleData', methods=['POST'])
 def titled_data():
-    return jsonify({"MOTD": "pp"})
+    return jsonify({"MOTD": "WELCOME TO METRO TAGS, THIS IS A GOOD GORILLA TAG COPY. THW OWNER IS: IRES."})
 
 @app.route("/api/CheckForBadName", methods=["POST", "GET"])
 def checkforbadname():
