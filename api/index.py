@@ -8,9 +8,9 @@ from datetime import datetime, timezone
 
 class GameInfo:
     def __init__(self):
-        self.TitleId = ""
-        self.SecretKey = ""
-        self.ApiKey = ""
+        self.TitleId = "1D8CA4"
+        self.SecretKey = "EN4U5Q5MPJPD1PX79ONM486X9GRN1QDNDYFQZ37T3J3P6JZOX8"
+        self.ApiKey = "OC|7827748027319830|9e03194a2f0b31991c313b053b326077"
 
     def GetAuthHeaders(self) -> dict:
         return {
@@ -23,9 +23,9 @@ class GameInfo:
 
 settings = GameInfo()
 
-settings.TitleId = ""
-settings.SecretKey = ""
-settings.ApiKey = ""
+settings.TitleId = "1D8CA4"
+settings.SecretKey = "EN4U5Q5MPJPD1PX79ONM486X9GRN1QDNDYFQZ37T3J3P6JZOX8"
+settings.ApiKey = "OC|7827748027319830|9e03194a2f0b31991c313b053b326077"
 
 playfabCache = {}
 muteCache = {}
